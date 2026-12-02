@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Hands-on: share a tab with an agent",
+  "version": "0.2.0",
+  "description": "Share a tab with a local agent, scoped: it reads, opens allowlisted pages in its own tab, and fills forms you can see. It never clicks or submits.",
+  "minimum_chrome_version": "116",
+  "icons": {
+    "16": "icons/hand-on-16.png",
+    "32": "icons/hand-on-32.png",
+    "48": "icons/hand-on-48.png",
+    "128": "icons/hand-on-128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Not shared · click to share this tab",
+    "default_icon": {
+      "16": "icons/hand-off-16.png",
+      "32": "icons/hand-off-32.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": ["activeTab", "tabs", "scripting", "storage"],
+  "optional_host_permissions": ["http://*/*", "https://*/*"]
+}

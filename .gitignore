@@ -1,0 +1,4 @@
+node_modules/
+# Your personal allowlists; start from extension/config.example.js.
+extension/config.js
+.DS_Store

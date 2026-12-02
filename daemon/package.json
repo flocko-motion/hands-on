@@ -1,0 +1,13 @@
+{
+  "name": "hands-on-daemon",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local bridge between the Hands-on browser extension and agents.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

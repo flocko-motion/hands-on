@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#E8743B"/>
+  <g fill="#fff">
+    <!-- fingers -->
+    <rect x="35" y="26" width="15" height="54" rx="7.5"/>
+    <rect x="53" y="16" width="15" height="64" rx="7.5"/>
+    <rect x="71" y="20" width="15" height="60" rx="7.5"/>
+    <rect x="89" y="32" width="15" height="48" rx="7.5"/>
+    <!-- thumb -->
+    <rect x="36.5" y="52" width="15" height="46" rx="7.5" transform="rotate(-35 44 96)"/>
+    <!-- palm -->
+    <rect x="35" y="58" width="69" height="54" rx="24"/>
+  </g>
+</svg>

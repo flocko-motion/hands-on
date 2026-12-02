@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#1F9D5C"/>
+  <!-- tap ripple above the fingertip -->
+  <path d="M39 27 A20 20 0 0 1 77 27" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+  <g fill="#fff">
+    <!-- index finger, pointing up -->
+    <rect x="50" y="34" width="16" height="56" rx="8"/>
+    <!-- curled fingers (knuckles) -->
+    <rect x="64" y="62" width="15" height="30" rx="7.5"/>
+    <rect x="77" y="66" width="15" height="28" rx="7.5"/>
+    <rect x="89" y="72" width="13" height="24" rx="6.5"/>
+    <!-- thumb -->
+    <rect x="35" y="70" width="15" height="34" rx="7.5" transform="rotate(-28 50 100)"/>
+    <!-- palm -->
+    <rect x="44" y="78" width="58" height="36" rx="16"/>
+  </g>
+</svg>
